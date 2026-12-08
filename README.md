@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=rect&color=5A0F24&height=120" width="100%" />
+<img src="banner.svg" width="100%" />
 
 🎓 Computer Science student, 5th semester at **LMU Munich**
 
@@ -11,4 +11,3 @@ Currently working on [CampusPath](https://github.com/saicharanpanja/CampusPath) 
 
 ### Tools & Platforms:
 <img src="https://skillicons.dev/icons?i=github,git,idea,vscode,windows" />
-
