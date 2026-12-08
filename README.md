@@ -10,4 +10,4 @@ Currently working on [CampusPath](https://github.com/saicharanpanja/CampusPath) 
 <img src="https://skillicons.dev/icons?i=java,python,c,haskell,rust" />
 
 ### Tools & Platforms:
-<img src="https://skillicons.dev/icons?i=github,git,idea,vscode,windows" />
+<img src="https://skillicons.dev/icons?i=github,git,idea,vscode,eclipse" />
